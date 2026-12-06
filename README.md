@@ -24,10 +24,3 @@ Local-first writing app. Books are folders, chapters are `.txt` files in a vault
 
 ## Features
 Three-pane editor, TXT vault, characters, outlines, name generator, **AI** (Anthropic, OpenAI or local Ollama; your own key), **Publish** helper (copy chapter + open site), **Plugins** (see docs/PLUGINS.md).
-
-## Get an Android APK without installing anything
-1. Create a free GitHub account and a new repository; upload every file from this folder (including the hidden `.github` folder).
-2. Open the repository's **Actions** tab, choose **Build Android APK**, press **Run workflow**.
-3. After about 15 to 25 minutes, open the finished run and download **inkwell-apk** under Artifacts. Unzip it.
-4. Copy the `.apk` to your phone, open it, and allow "Install unknown apps" for your file manager or browser when asked.
-The APK is a debug build signed with a debug key: fine for your own phone, not for the Play Store.
